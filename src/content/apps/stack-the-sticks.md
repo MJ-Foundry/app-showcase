@@ -7,10 +7,12 @@ accent: ['#b87449', '#e9c48f']
 platforms: ['Android']
 tech: ['TypeScript', 'Phaser 3', 'planck.js', 'Capacitor']
 tags: ['game', 'calm', 'physics']
-status: 'Coming Soon'
+status: 'Live'
 featured: false
 order: -4
-updated: 2026-11-07
+updated: 2026-12-09
+links:
+  playStore: 'https://play.google.com/store/apps/details?id=com.mjfoundry.stackthesticks'
 features:
   - 'Drag to pull out a stick: where you start is one end, where you let go is the other'
   - 'Real physics decides whether it holds, so balance and counterweights matter'
