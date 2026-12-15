@@ -19,7 +19,6 @@ features:
   - 'A hint that fills in the next cell the sheet already implies, and shows why'
   - 'Three hearts per picture: a wrong move flashes and clears without giving the answer away'
   - 'How to play opens before the first picture, and the first sheets light up where to begin'
-  - 'A daily picture, with a count of days in a row'
   - 'A roomier layout on tablets'
 related: ['fold', 'softmine']
 ---
@@ -32,7 +31,7 @@ out what they rule out, and a picture slowly appears.
 Every picture is drawn by hand for the game: animals, things from home,
 places and wide views. The first chapters are tiny sheets in a single colour; the
 last are big boards in six colours, where the logic runs long and the picture
-only makes sense near the end. A new daily picture waits on the menu.
+only makes sense near the end.
 
 Every level is checked by a solver, so each one can be finished a line at a
 time with no guessing. When you are stuck, the hint fills in a cell that the
