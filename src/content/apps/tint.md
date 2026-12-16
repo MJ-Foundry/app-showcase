@@ -7,10 +7,12 @@ accent: ['#7b4f7d', '#e98270']
 platforms: ['Android']
 tech: ['TypeScript', 'Phaser 3', 'Vite', 'Capacitor']
 tags: ['game', 'puzzle', 'nonogram']
-status: 'Coming Soon'
+status: 'Live'
 featured: false
 order: -3
-updated: 2026-12-10
+updated: 2026-12-16
+links:
+  playStore: 'https://play.google.com/store/apps/details?id=com.mjfoundry.tint'
 features:
   - 'Pictures in chapters that grow from tiny one-colour sheets to big boards in six colours'
   - 'Every picture can be solved by logic alone, without guessing, checked by a solver'
