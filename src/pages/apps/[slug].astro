@@ -185,7 +185,7 @@ const featureColumns = [d.features.slice(0, half), d.features.slice(half)].filte
           <div><dt>Data</dt><dd class="side-value">{d.dataCollection}</dd></div>
           <div><dt>Internet</dt><dd class="side-value">{d.internet}</dd></div>
           <div><dt>Account</dt><dd class="side-value">{d.account}</dd></div>
-          <div><dt>Ads</dt><dd class="side-value">{d.ads}</dd></div>
+          {d.ads && <div><dt>Ads</dt><dd class="side-value">{d.ads}</dd></div>}
         </dl>
         <div class="side-block">
           <a href={withBase('/privacy')} class="side-link">Privacy policy →</a>
