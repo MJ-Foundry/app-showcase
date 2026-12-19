@@ -23,6 +23,10 @@ features:
   - 'How to play opens before the first picture, and the first sheets light up where to begin'
   - 'A roomier layout on tablets'
 related: ['fold', 'softmine']
+# Optional rewarded ads (AdMob) from 1.1 — the Ads row is hidden on purpose.
+dataCollection: 'Only by Google AdMob, for optional ads'
+internet: 'Plays offline; ads need a connection'
+ads: ''
 ---
 
 Every row and column of the sheet carries a short clue: the runs of colour it

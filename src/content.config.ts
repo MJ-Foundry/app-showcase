@@ -38,6 +38,7 @@ const apps = defineCollection({
     dataCollection: z.string().default('No data collected'),
     internet: z.string().default('Works offline'),
     account: z.string().default('Not required'),
+    /** Set to '' to hide the row (an app with optional ads shows none). */
     ads: z.string().default('None'),
 
     /* --- Status & meta -------------------------------------------------- */
