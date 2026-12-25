@@ -3,7 +3,7 @@ import BaseLayout from '@layouts/BaseLayout.astro';
 import { SITE } from '@lib/site';
 
 // Bump this when the policy text materially changes.
-const lastUpdated = 'December 19, 2026';
+const lastUpdated = 'December 26, 2026';
 
 const sections = [
   {
@@ -19,7 +19,7 @@ const sections = [
       'Our apps do not require an account and do not ask you for your name, email address, or other directly identifying information.',
       'Some apps may offer optional usage statistics. If you choose to enable them, we collect information about how the app is used, such as when the app is opened and which features are used. The analytics service may also collect limited technical information such as app version, device type, operating system version, language, and the country your connection appears to come from.',
       'The analytics service also attaches a random identifier for your installation. It is not derived from you or your device, is not shared with any other app, and does not survive reinstalling. We hold nothing that links it to you, and we do not try to.',
-      'Some free games show ads, and only ads you choose to watch, for example to get an extra life. They use Google AdMob, which collects information from your device to show and measure ads — see Advertising below. We do not receive this information ourselves.',
+      'Some free apps and games show ads: either a banner on some screens, or only ads you choose to watch, for example to get an extra life. They use Google AdMob, which collects information from your device to show and measure ads — see Advertising below. We do not receive this information ourselves.',
       'Anything you create or configure within an app — such as saved settings, preferences, or content — is stored locally on your device unless the app’s privacy section says otherwise.',
     ],
   },
@@ -36,16 +36,17 @@ const sections = [
       'Some apps may use Google Analytics for Firebase to provide optional usage statistics. Google processes this information as part of providing the analytics service. Information collected through Firebase Analytics may be processed on servers outside the EU/EEA, relying on the European Commission’s Standard Contractual Clauses and Google’s certification under the EU–US Data Privacy Framework.',
       'Some games offer an optional leaderboard through Google Play Games Services. If you sign in, Google shares your Play Games player ID and display name with the game, and your scores are sent to Google and shown on the leaderboard under that name. Google processes this information under its own privacy policy.',
       'Some apps look things up on public services when you ask them to — for example a reading app that searches public libraries for a book. The words you search for, and your device’s IP address as with any internet request, are then sent to that service, which handles them under its own privacy policy. We do not receive or store them. The app’s privacy section names the services it uses.',
-      'Some games use Google AdMob to offer optional ads; see Advertising below.',
+      'Some apps and games use Google AdMob to show ads; see Advertising below.',
+      'Purchases inside an app are made through Google Play. Google handles the payment and tells the app whether something has been bought on your Google account. We do not receive your payment details.',
       'If you download an app from a store such as Google Play, that store may collect information according to its own privacy policy. We do not control how those stores process your information.',
     ],
   },
   {
     heading: 'Advertising',
     body: [
-      'Some free games offer optional rewarded ads: the game never shows an ad on its own, but you can choose to watch one, for example to continue a level with an extra life. The ads are provided by Google AdMob. An app that can show ads is marked “Contains ads” on Google Play, and its privacy section on this website names AdMob.',
-      'To show ads, measure them and prevent fraud, the Google Mobile Ads SDK in the app collects information from your device and sends it to Google. This can include your device’s advertising ID, your IP address (from which an approximate location can be derived), device and app information such as model, operating system and app version, and how you interact with ads. Google processes this information under its own privacy policy (policies.google.com/privacy) and explains how it uses information from apps that use its services at policies.google.com/technologies/partner-sites.',
-      'If you are in the European Economic Area, the United Kingdom or Switzerland, the game asks for your consent when it starts, using Google’s consent form. If you consent, Google may show personalised ads based on information about you. If you do not, Google shows only non-personalised or limited ads, which are based on context such as the app rather than on a profile of you, and uses information only as needed for purposes such as measuring ads and preventing fraud.',
+      'Some free games offer optional rewarded ads: the game never shows an ad on its own, but you can choose to watch one, for example to continue a level with an extra life. Other free apps show a banner on some screens, and may sell something that removes it. The ads are provided by Google AdMob. An app that can show ads is marked “Contains ads” on Google Play, and its privacy section on this website names AdMob.',
+      'To show ads, measure them and prevent fraud, the Google Mobile Ads SDK in the app collects information from your device and sends it to Google. This can include your device’s advertising ID (unless the app’s privacy section says that the app does not use it), your IP address (from which an approximate location can be derived), device and app information such as model, operating system and app version, and how you interact with ads. Google processes this information under its own privacy policy (policies.google.com/privacy) and explains how it uses information from apps that use its services at policies.google.com/technologies/partner-sites.',
+      'If you are in the European Economic Area, the United Kingdom or Switzerland, the app asks for your consent when it starts, using Google’s consent form. If you consent, Google may show personalised ads based on information about you, unless the app’s privacy section says that its ads are never personalised. If you do not, Google shows only non-personalised or limited ads, which are based on context such as the app rather than on a profile of you, and uses information only as needed for purposes such as measuring ads and preventing fraud.',
       'We do not receive the information AdMob collects, and we do not link it to anything stored in the app. We receive only aggregated reports, such as how many ads were shown.',
     ],
   },
@@ -59,7 +60,7 @@ const sections = [
   {
     heading: 'Children’s Privacy',
     body: [
-      'Our apps are not directed specifically at children, and we do not knowingly collect directly identifying personal information from children. Games that show ads are not designed for children.',
+      'Our apps are not directed specifically at children, and we do not knowingly collect directly identifying personal information from children. Apps and games that show ads are not designed for children.',
     ],
   },
   {
@@ -69,7 +70,7 @@ const sections = [
       'For optional usage statistics, your consent is the legal basis for processing. You can withdraw your consent at any time. Turning statistics off stops further analytics collection. Withdrawing is as easy as giving it, and it does not affect processing that already took place.',
       'The usage statistics we collect are not linked by us to your name, account, email address, or other information that allows us to identify you as an individual. Because we cannot identify an individual user from these statistics, we generally cannot locate or provide specific analytics data relating to you, or delete it on an individual basis. We do not collect additional identifying information solely for this purpose.',
       'Analytics data is automatically deleted in accordance with our retention settings. Event-level analytics data is currently retained for up to two months.',
-      'Ads are optional: the game can be played without ever watching one. Where your consent is required, you can change your choice at any time under Ad privacy choices in the game’s settings. Withdrawing consent does not affect ads already shown.',
+      'Rewarded ads are optional: the game can be played without ever watching one. Where your consent is required, you can change your choice at any time in the settings of the app or game, under Ad privacy choices or Change ad choices. Withdrawing consent does not affect ads already shown.',
       'You can reset or delete your device’s advertising ID, or opt out of personalised ads, in your Android settings under Privacy → Ads (the exact menu depends on your device). You can also control personalised ads from Google at myadcenter.google.com.',
       'Leaderboards are optional, and every game can be played without signing in. You can hide your game activity, or delete your Play Games data, in your Google Play Games settings.',
       'If you believe that we have handled your personal data incorrectly, you have the right to lodge a complaint with a data protection authority.',
