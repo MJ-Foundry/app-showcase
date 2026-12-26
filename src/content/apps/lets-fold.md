@@ -48,8 +48,8 @@ says what you are probably seeing, why it happened and how to put it right. The
 folds that come back again and again can be practiced on their own.
 
 All the models are traditional ones, handed down without a known designer. Some
-of them come in a model pack that you pay for once. Every model in the pack can
-be watched as it folds before you decide.
+of them come in a model pack that you pay for once. You can see the first
+folds and the finished model before you decide.
 
 Favorites and progress are saved on your phone. There is no account. The ads are
 not personalised and the app does not use your advertising ID.
