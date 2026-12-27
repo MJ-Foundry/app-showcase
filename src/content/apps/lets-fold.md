@@ -10,7 +10,7 @@ tags: ['origami', 'craft', '3D']
 status: 'Coming Soon'
 featured: false
 order: -7
-updated: 2026-12-26
+updated: 2026-12-27
 features:
   - 'The paper folds in front of you in 3D, step by step, and stops until you are ready'
   - 'Turn the model with a finger and look at it from any side'
@@ -18,7 +18,7 @@ features:
   - 'Pull the layers apart to see which one to take hold of'
   - 'Help on the hard steps: what usually goes wrong, and how to put it right'
   - 'Practice the basic folds on their own, then go back to the step you were on'
-  - 'Traditional models from easy to hard: boats, boxes, birds, letters and more'
+  - 'Models from easy to hard: boats, boxes, birds, other animals, letters and more'
   - 'English and Swedish, light and dark, and the screen stays on while you fold'
   - 'A model pack with more models, paid once, that also removes the ads'
 screenshots:
@@ -47,9 +47,9 @@ When your paper does not look like the picture, the hard steps have help. It
 says what you are probably seeing, why it happened and how to put it right. The
 folds that come back again and again can be practiced on their own.
 
-All the models are traditional ones, handed down without a known designer. Some
-of them come in a model pack that you pay for once. You can see the first
-folds and the finished model before you decide.
+The models are traditional ones, handed down without a known designer, plus a
+sperm whale of our own design. Some of them come in a model pack that you pay for
+once. You can see each finished model in 3D before you decide.
 
 Favorites and progress are saved on your phone. There is no account. The ads are
 not personalised and the app does not use your advertising ID.
