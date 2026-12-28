@@ -7,10 +7,12 @@ accent: ['#6f5bd9', '#ffb37a']
 platforms: ['Android']
 tech: ['TypeScript', 'three.js', 'Vite', 'Capacitor']
 tags: ['origami', 'craft', '3D']
-status: 'Coming Soon'
+status: 'Live'
 featured: false
 order: -7
-updated: 2026-12-28
+updated: 2026-12-29
+links:
+  playStore: 'https://play.google.com/store/apps/details?id=com.mjfoundry.origami'
 features:
   - 'The paper folds in front of you in 3D, step by step, and stops until you are ready'
   - 'Turn the model with a finger and look at it from any side'
