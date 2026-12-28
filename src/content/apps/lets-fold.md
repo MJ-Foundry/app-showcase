@@ -10,7 +10,7 @@ tags: ['origami', 'craft', '3D']
 status: 'Coming Soon'
 featured: false
 order: -7
-updated: 2026-12-27
+updated: 2026-12-28
 features:
   - 'The paper folds in front of you in 3D, step by step, and stops until you are ready'
   - 'Turn the model with a finger and look at it from any side'
@@ -29,7 +29,7 @@ screenshots:
   - { src: '/screens/lets-fold/5.webp', alt: 'The layers of a folded cicada pulled apart' }
   - { src: '/screens/lets-fold/6.webp', alt: 'A finished crane' }
 related: ['massage-atlas', 'softbox']
-dataCollection: 'Only by Google AdMob, for the ads. Never personalised, no advertising ID'
+dataCollection: 'Only by Google AdMob, for the ads'
 internet: 'Folds offline; ads and the purchase need a connection'
 ads: 'A banner under the menu, never while folding. The model pack removes it'
 ---
@@ -51,5 +51,6 @@ The models are traditional ones, handed down without a known designer, plus a
 sperm whale of our own design. Some of them come in a model pack that you pay for
 once. You can see each finished model in 3D before you decide.
 
-Favorites and progress are saved on your phone. There is no account. The ads are
-not personalised and the app does not use your advertising ID.
+Favorites and progress are saved on your phone. There is no account. The ads
+come from Google AdMob. Where the law asks for it the app asks for your consent
+first, and you can change your choice in the settings.
