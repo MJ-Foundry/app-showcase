@@ -1,6 +1,6 @@
 ---
 title: "Let's Fold"
-tagline: Origami in 3D, one fold at a time.
+tagline: Origami in 3D.
 description: Learn origami by watching the paper itself. Every fold happens in 3D, you can turn the model like the paper in your hands, and there is help when yours does not look like the picture.
 icon: /icons/lets-fold.png
 accent: ['#6f5bd9', '#ffb37a']
