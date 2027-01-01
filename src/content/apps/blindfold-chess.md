@@ -21,8 +21,8 @@ features:
   - 'Moves can be read aloud with the voice in your phone'
   - 'Light and dark'
 screenshots:
-  - { src: '/screens/blindfold-chess/discs.webp', alt: 'A game where every piece is a plain disc' }
   - { src: '/screens/blindfold-chess/no-board.webp', alt: 'A game without a board, with buttons for piece, letter and number' }
+  - { src: '/screens/blindfold-chess/discs.webp', alt: 'A game where every piece is a plain disc' }
   - { src: '/screens/blindfold-chess/pawns.webp', alt: 'A game where only the pawns are shown' }
   - { src: '/screens/blindfold-chess/exercises.webp', alt: 'The list of exercises' }
   - { src: '/screens/blindfold-chess/knight.webp', alt: 'The route of a knight across the board' }
