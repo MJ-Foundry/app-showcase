@@ -21,12 +21,12 @@ features:
   - 'Moves can be read aloud with the voice in your phone'
   - 'Light and dark'
 screenshots:
-  - { src: '/screens/blindfold-chess/1.webp', alt: 'A game where every piece is a plain disc' }
-  - { src: '/screens/blindfold-chess/2.webp', alt: 'A game without a board, with buttons for piece, letter and number' }
-  - { src: '/screens/blindfold-chess/3.webp', alt: 'A game where only the pawns are shown' }
-  - { src: '/screens/blindfold-chess/4.webp', alt: 'The list of exercises' }
-  - { src: '/screens/blindfold-chess/5.webp', alt: 'The route of a knight across the board' }
-  - { src: '/screens/blindfold-chess/6.webp', alt: 'A checkmate to find from a list of pieces' }
+  - { src: '/screens/blindfold-chess/discs.webp', alt: 'A game where every piece is a plain disc' }
+  - { src: '/screens/blindfold-chess/no-board.webp', alt: 'A game without a board, with buttons for piece, letter and number' }
+  - { src: '/screens/blindfold-chess/pawns.webp', alt: 'A game where only the pawns are shown' }
+  - { src: '/screens/blindfold-chess/exercises.webp', alt: 'The list of exercises' }
+  - { src: '/screens/blindfold-chess/knight.webp', alt: 'The route of a knight across the board' }
+  - { src: '/screens/blindfold-chess/mate.webp', alt: 'A checkmate to find from a list of pieces' }
 related: ['tint', 'stack-the-sticks']
 ---
 
