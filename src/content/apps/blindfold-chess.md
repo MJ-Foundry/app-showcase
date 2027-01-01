@@ -10,7 +10,7 @@ tags: ['chess', 'memory', 'learning']
 status: 'Coming Soon'
 featured: false
 order: -8
-updated: 2026-12-30
+updated: 2027-01-01
 features:
   - 'A path of short challenges, where every chapter ends with a game that shows a little less'
   - 'Every exercise open from the start: find squares, follow openings, rebuild positions, plan knight routes, spot checkmates'
