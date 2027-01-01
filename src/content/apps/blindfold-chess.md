@@ -7,10 +7,12 @@ accent: ['#1f3543', '#f7c04a']
 platforms: ['Android']
 tech: ['React Native', 'Expo', 'TypeScript', 'chess.js']
 tags: ['chess', 'memory', 'learning']
-status: 'Coming Soon'
+status: 'Live'
 featured: false
 order: -8
 updated: 2027-01-01
+links:
+  playStore: 'https://play.google.com/store/apps/details?id=com.mjfoundry.blindfoldedchess'
 features:
   - 'A path of short challenges, where every chapter ends with a game that shows a little less'
   - 'Every exercise open from the start: find squares, follow openings, rebuild positions, plan knight routes, spot checkmates'
