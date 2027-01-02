@@ -10,7 +10,7 @@ tags: ['game', 'puzzle', 'origami']
 dataCollection: 'Anonymous usage statistics, off by default'
 status: 'Live'
 featured: true
-order: 5
+order: 3
 updated: 2026-10-04
 links:
   playStore: 'https://play.google.com/store/apps/details?id=com.mjfoundry.fold'

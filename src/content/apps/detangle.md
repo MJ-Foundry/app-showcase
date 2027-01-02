@@ -8,8 +8,8 @@ platforms: ['Android']
 tech: ['TypeScript', 'three.js', 'Vite', 'Capacitor']
 tags: ['game', 'calm', 'physics']
 status: 'Live'
-featured: false
-order: -2
+featured: true
+order: 2
 updated: 2026-11-08
 links:
   playStore: 'https://play.google.com/store/apps/details?id=com.mjfoundry.detangle'

@@ -9,7 +9,7 @@ tech: ['React Native', 'Expo SDK 57', 'expo-router', 'expo-notifications', 'Asyn
 tags: ['routines', 'reminders', 'household']
 status: 'Live'
 featured: true
-order: 6
+order: 5
 updated: 2026-10-04
 links:
   playStore: 'https://play.google.com/store/apps/details?id=com.mjfoundry.repeatio'

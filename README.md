@@ -64,7 +64,7 @@ platforms: ["Web"]                 # Web | iOS | Android | macOS | CLI
 tech: ["Astro", "Tailwind"]
 tags: ["productivity"]             # at most 3
 status: Live                       # Live | Beta | In Progress | Coming Soon | Archived
-featured: true                     # show in the homepage spotlight
+featured: true                     # show in the homepage spotlight (the six most downloaded, most first)
 order: 1                           # lower sorts first
 updated: 2026-07-20
 links:

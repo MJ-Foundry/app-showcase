@@ -10,8 +10,8 @@ tags: ['game', 'calm', 'physics']
 dataCollection: 'Leaderboard scores (optional)'
 internet: 'Not required'
 status: 'Live'
-featured: false
-order: 7
+featured: true
+order: 4
 updated: 2026-10-14
 links:
   playStore: 'https://play.google.com/store/apps/details?id=com.mjfoundry.roset'
